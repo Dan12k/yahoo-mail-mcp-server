@@ -192,3 +192,11 @@ Plan: put the strongest feed posts on Sunday and Monday at 6pm. Other feed posts
 ## Part 6 - Trial reel bank, 15 a week (added 30 Nov)
 Based on 15-29 Nov results. "Rate it" (41.5k reach), "Rate the Cold Start" (27.9k), "erm Yes!" (21.3k) and "Too much swag" (13.4k) were the winners. All 10 Polo-only reels stayed under 1.3k. Weekly mix: 6 S55 (Rate + surprise), 4 his vs mine / partner, 3 S55 mood/story, 2 Polo humour (never specs).
 The reel ideas themselves are in the 30 Nov chat. Rules: action in the first second, one line of text from frame 1, under 10 seconds, no near-duplicate clips on the same day.
+
+---
+
+## Part 7 - Winter plan while the S55 is in storage (added 30 Nov)
+The S55 is stored until next year, so the Polo becomes the main car for 1-2 months. Old S55 footage gets re-edited with new hooks, not reposted as it was.
+Weekly mix: 2 Polo story carousels, 1 S55 throwback carousel, about 6 Polo trial reels (build series, winter daily, Aura wash, funny), about 5 S55 re-edits using the Rate/surprise hooks, and about 2 his-vs-mine reels using old S55 clips.
+Polo series: "Stage 1 diaries" (vote, booking, install, before/after drive), "Winter daily" and "Aura wash" (fits the snow foam).
+Expect lower reach than the S55 weeks. Judge it on followers per 1,000 reach - Polo carousels convert at 2-3 per 1,000.
