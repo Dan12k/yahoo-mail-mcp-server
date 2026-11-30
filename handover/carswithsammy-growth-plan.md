@@ -186,3 +186,9 @@ Opinions: "Car people only - what's a car everyone hates that you secretly love?
 ### Posting times (17 posts, 15 Oct to 13 Nov - small sample)
 Her two biggest posts went out on a Sunday and a Monday at about 6pm UK time. Evening posts between 5pm and 7pm did best. The two morning reels flopped, but they were also "hi" reels, so the time isn't proven to be the cause. Day of the week mattered less than the caption: the 8 Nov Sunday post flopped with a two-word caption.
 Plan: put the strongest feed posts on Sunday and Monday at 6pm. Other feed posts Tuesday to Thursday, 5pm to 7pm. 4 or 5 feed posts a week, not every day. Stories daily. Trial Reels can go out any day, because followers don't see them.
+
+---
+
+## Part 6 - Trial reel bank, 15 a week (added 30 Nov)
+Based on 15-29 Nov results. "Rate it" (41.5k reach), "Rate the Cold Start" (27.9k), "erm Yes!" (21.3k) and "Too much swag" (13.4k) were the winners. All 10 Polo-only reels stayed under 1.3k. Weekly mix: 6 S55 (Rate + surprise), 4 his vs mine / partner, 3 S55 mood/story, 2 Polo humour (never specs).
+The reel ideas themselves are in the 30 Nov chat. Rules: action in the first second, one line of text from frame 1, under 10 seconds, no near-duplicate clips on the same day.
