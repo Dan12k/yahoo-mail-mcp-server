@@ -117,3 +117,4 @@ IMPORTANT (30 Nov): the S55 is in winter storage until next year. Focus is the P
 Preference (7 Dec): no tagging other accounts and no screenshots of other people's comments in posts.
 Preference (7 Dec): don't use 'leave the clutch alone for now' in Stage 1 diaries content.
 Bio chosen (10 Dec): 'UK Car Enthusiast 🇬🇧 Polo GTI + his S55 AMG / Car shows & honest opinions / My own snow foam 🫧 Aura x Splash ⬇️' (Sammy updates it in the app; the API can't edit bios).
+Highlights updated by Sammy (10 Dec) - not verified (the API can't read highlights).
