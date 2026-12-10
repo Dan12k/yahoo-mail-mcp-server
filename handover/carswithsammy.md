@@ -116,3 +116,4 @@ IMPORTANT (30 Nov): the S55 is in winter storage until next year. Focus is the P
 7 Dec: replies posted (approved) to le_on.007 (without 'send me the before and after'), oscer55, lkoe01, stevesachs11, stefan_fatiic14, braxtondonny, montiscars (top-level comment), gsx8rtard and ihatethegovernment01. Skipped: umut_aratt (exhaust question), montiscars thread reply, ieba0 thread reply, saakedvries. Hid fernanbau99 18124288307056238 and posted_boi_p 18350826496284666.
 Preference (7 Dec): no tagging other accounts and no screenshots of other people's comments in posts.
 Preference (7 Dec): don't use 'leave the clutch alone for now' in Stage 1 diaries content.
+Bio chosen (10 Dec): 'UK Car Enthusiast 🇬🇧 Polo GTI + his S55 AMG / Car shows & honest opinions / My own snow foam 🫧 Aura x Splash ⬇️' (Sammy updates it in the app; the API can't edit bios).
